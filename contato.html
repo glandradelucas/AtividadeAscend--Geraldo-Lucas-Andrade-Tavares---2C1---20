@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCEND - Contato</title>
+    <link rel="stylesheet" href="contato.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="baseCabecalho">
+            <img src="imagens/Ícone do site.png" alt="Logo ASCEND" class="Icone">
+            <p class="nome">ASCEND</p>
+        </div>
+
+        <ul>
+            <li><a href="index.html">HOME</a>  -</li>
+            <li><a href="quemsomos.html">QUEM SOMOS</a>  -</li>
+            <li><a href="busca.html">BUSCA</a>  -</li>
+            <li><a href="contato.html">CONTATO</a>  -</li>
+            <li><a href="cadastro.html">CADASTRO</a>  -</li>
+            <li><a href="pedidos.html">CARRINHO</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <div class="contatoContainer">
+            <div class="contatoCaixa">
+
+                <h1 class="contatoTitulo">ATENDIMENTO AO CLIENTE</h1>
+
+                <form class="contatoForm">
+
+                    <div class="campo campoFull">
+                        <label for="assunto">ASSUNTO *</label>
+                        <input type="text" id="assunto" placeholder="DIGITE AQUI" required>
+                    </div>
+
+                    <div class="linhaDupla">
+                        <div class="campo">
+                            <label for="nome">NOME *</label>
+                            <input type="text" id="nome" placeholder="DIGITE AQUI" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="sobrenome">SOBRENOME *</label>
+                            <input type="text" id="sobrenome" placeholder="DIGITE AQUI" required>
+                        </div>
+                    </div>
+
+                    <div class="linhaDupla">
+                        <div class="campo">
+                            <label for="email">EMAIL *</label>
+                            <input type="email" id="email" placeholder="DIGITE AQUI" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="telefone">TELEFONE:</label>
+                            <input type="tel" id="telefone" placeholder="DIGITE AQUI">
+                        </div>
+                    </div>
+
+                    <div class="campo campoFull">
+                        <textarea placeholder="MENSAGEM" rows="5"></textarea>
+                    </div>
+
+                    <div class="anexarLinha">
+                        <button type="button" class="btnAnexar">📎 ANEXAR ARQUIVO</button>
+                    </div>
+
+                    <button type="submit" class="btnEnviar">ENVIAR MENSAGEM</button>
+
+                </form>
+
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

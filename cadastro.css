@@ -1,0 +1,223 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #444;
+    min-height: 100vh;
+}
+
+header{
+    background-color: #1E1E1E;
+    height: 106px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    border: 2px solid #000000;
+}
+
+.baseCabecalho{
+    font-family: "BBH Hegarty", sans-serif;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nome{
+    font-size: 36px;
+    color: white;
+    -webkit-text-stroke: 3px black;
+}
+
+.Icone{
+    width: 82px;
+    height: 82px;
+}
+
+ul{
+    font-family: "BBH Hegarty", sans-serif;
+    color: white;
+    -webkit-text-stroke: 1px black;
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    font-size: 24px;
+}
+
+ul a{
+    color: white;
+    text-decoration: none;
+    -webkit-text-stroke: 1px black;
+}
+
+ul a:hover{
+    opacity: 0.7;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+}
+
+.loginContainer{
+    width: 1800.75px;
+    max-width: 100%;
+    margin: 20px auto;
+    background-color: #06B4CB;
+    border-radius: 30px;
+    border: 2px solid #000000;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.loginGrid{
+    width: 100%;
+    max-width: 900px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.painelLogin, .painelCriar{
+    background-color: #A8E6F0;
+    border: 2px solid #000000;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.painelCriar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 12px;
+}
+
+.loginTitulo{
+    font-family: "BBH Hegarty", sans-serif;
+    color: #06B4CB;
+    -webkit-text-stroke: 1px black;
+    font-size: 32px;
+    text-align: center;
+}
+
+.loginSubtitulo{
+    font-family: "BBH Hegarty", sans-serif;
+    color: #06B4CB;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 20px;
+    -webkit-text-stroke: 1px black;
+}
+
+.loginForm{
+    display: grid;
+    gap: 16px;
+}
+
+.campo{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo label{
+    font-family: "BBH Hegarty", sans-serif;
+    font-size: 16px;
+    color: #000;
+}
+
+.campo input{
+    font-family: "BBH Hegarty", sans-serif;
+    border: 2px solid #000000;
+    border-radius: 20px;
+    padding: 10px 16px;
+    font-size: 15px;
+    outline: none;
+}
+
+.campoSenha{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.campoSenha input{
+    width: 100%;
+}
+
+.olhoSenha{
+    position: absolute;
+    right: 16px;
+    cursor: pointer;
+}
+
+.lembrar{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: "BBH Hegarty", sans-serif;
+    font-size: 13px;
+}
+
+.btnAcessar, .btnCriarConta{
+    font-family: "BBH Hegarty", sans-serif;
+    background-color: #06B4CB;
+    color: white;
+    -webkit-text-stroke: 0.5px black;
+    border: 2px solid #000000;
+    border-radius: 20px;
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btnAcessar:hover, .btnCriarConta:hover{
+    opacity: 0.85;
+}
+
+.divisorOu{
+    text-align: center;
+    font-family: "BBH Hegarty", sans-serif;
+    font-size: 13px;
+    color: #000;
+    position: relative;
+}
+
+.btnSocial{
+    font-family: "BBH Hegarty", sans-serif;
+    background-color: #fff;
+    border: 2px solid #000000;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btnSocial:hover{
+    background-color: #eee;
+}
+
+.iconeCriar{
+    font-size: 48px;
+}
+
+.criarTitulo{
+    font-family: "BBH Hegarty", sans-serif;
+    color: #06B4CB;
+    -webkit-text-stroke: 1px black;
+    font-size: 24px;
+}
+
+.criarTexto{
+    font-family: "BBH Hegarty", sans-serif;
+    color: #06B4CB;
+    font-size: 13px;
+    line-height: 1.5;
+}

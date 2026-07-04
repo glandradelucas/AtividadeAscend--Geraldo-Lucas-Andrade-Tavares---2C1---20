@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCEND - Acesse sua Conta</title>
+    <link rel="stylesheet" href="cadastro.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="baseCabecalho">
+            <img src="imagens/Ícone do site.png" alt="Logo ASCEND" class="Icone">
+            <p class="nome">ASCEND</p>
+        </div>
+
+        <ul>
+            <li><a href="index.html">HOME</a>  -</li>
+            <li><a href="quemsomos.html">QUEM SOMOS</a>  -</li>
+            <li><a href="busca.html">BUSCA</a>  -</li>
+            <li><a href="contato.html">CONTATO</a>  -</li>
+            <li><a href="cadastro.html">CADASTRO</a>  -</li>
+            <li><a href="pedidos.html">CARRINHO</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <div class="loginContainer">
+
+            <div class="loginGrid">
+
+                <div class="painelLogin">
+                    <h1 class="loginTitulo">ACESSE SUA CONTA</h1>
+                    <p class="loginSubtitulo">INFORME SEUS DADOS PARA CONTINUAR</p>
+
+                    <form class="loginForm">
+
+                        <div class="campo">
+                            <label for="email">EMAIL *</label>
+                            <input type="email" id="email" placeholder="DIGITE AQUI" >
+                        </div>
+
+                        <div class="campo">
+                            <label for="senha">SENHA *</label>
+                            <div class="campoSenha">
+                                <input type="password" id="senha" placeholder="DIGITE AQUI" >
+                                <span class="olhoSenha">👁</span>
+                            </div>
+                        </div>
+
+                        <div class="lembrar">
+                            <input type="checkbox" id="lembrar">
+                            <label for="lembrar">LEMBRAR MEUS DADOS</label>
+                        </div>
+
+                        <button type="submit" class="btnAcessar">ACESSAR CONTA</button>
+
+                        <div class="divisorOu">OU</div>
+
+                        <button type="button" class="btnSocial">🔵 ACESSAR COM O GOOGLE</button>
+                        <button type="button" class="btnSocial">⚫ ACESSAR COM O GITHUB</button>
+
+                    </form>
+                </div>
+
+                <div class="painelCriar">
+                    <div class="iconeCriar">👤➕</div>
+                    <h2 class="criarTitulo">NOVO POR AQUI?</h2>
+                    <p class="criarTexto">
+                        CRIE SUA CONTA POR AQUI E RECEBA TODOS OS BENEFÍCIOS DE UM CLIENTE ASCEND!
+                    </p>
+                    <button type="button" class="btnCriarConta">CRIAR CONTA</button>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>

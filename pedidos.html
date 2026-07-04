@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCEND - Pedidos</title>
+    <link rel="stylesheet" href="pedidos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="baseCabecalho">
+            <img src="imagens/Ícone do site.png" alt="Logo ASCEND" class="Icone">
+            <p class="nome">ASCEND</p>
+        </div>
+
+        <ul>
+            <li><a href="index.html">HOME</a>  -</li>
+            <li><a href="quemsomos.html">QUEM SOMOS</a>  -</li>
+            <li><a href="busca.html">BUSCA</a>  -</li>
+            <li><a href="contato.html">CONTATO</a>  -</li>
+            <li><a href="cadastro.html">CADASTRO</a>  -</li>
+            <li><a href="pedidos.html">CARRINHO</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <div class="pedidosContainer">
+
+            <div class="pedidoCaixa">
+
+                <h1 class="pedidoTitulo">🛒 PRODUTOS E SERVIÇOS</h1>
+
+                <div class="itemPedido">
+                    <img src="imagens/shopping.webp" alt="Processador Ryzen 7 5700X">
+
+                    <div class="itemInfo">
+                        <p class="itemDescricao">
+                            Processador AMD Ryzen 7 5700X, 3.4GHz (4.6GHz Max Turbo),
+                            Cache 36MB, AM4, Sem Vídeo - 100-100000926WOF
+                        </p>
+
+                        <p class="itemTotalLabel">TOTAL A PAGAR</p>
+                        <p class="itemTotalValor">1.500,00 R$</p>
+
+                        <div class="itemQuantidade">
+                            <button type="button" class="btnRemover">🗑</button>
+                            <input type="text" value="1" class="quantidadeInput">
+                            <button type="button" class="btnMais">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pedidoBotoes">
+                    <button type="button" class="btnAdicionar">ADICIONAR MAIS ITENS</button>
+                    <button type="button" class="btnContinuar">CONTINUAR</button>
+                </div>
+
+            </div>
+
+            <div class="outrosProdutos">
+
+                <div class="card">
+                    <img src="imagens/shopping.webp" alt="Placa de vídeo RTX 4060">
+                    <div class="info">
+                        <h3>RTX 4060</h3>
+                        <p>2.980,00 R$</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="imagens/shopping.webp" alt="Memória RAM">
+                    <div class="info">
+                        <h3>MEMÓRIA RAM</h3>
+                        <p>1.500,00 R$</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="imagens/shopping.webp" alt="Placa Mãe">
+                    <div class="info">
+                        <h3>PLACA MÃE</h3>
+                        <p>809,00 R$</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
